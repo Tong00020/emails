@@ -1,0 +1,10 @@
+flask>=2.0.1
+transformers>=4.30.0
+torch>=2.0.0
+pdfminer.six
+nltk>=3.8.1
+PyPDF2>=3.0.0
+sentence-transformers>=2.2.2
+scikit-learn>=1.0.2
+pysentimiento
+protobuf>=3.20.0
